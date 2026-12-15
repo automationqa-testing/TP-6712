@@ -1,0 +1,13 @@
+[project]
+name = "tp-6712-kics-sample"
+version = "1.0.0"
+description = "Minimal project so the platform can detect build type and language version; the IaC files are the kics scan target (TP-6712)."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
